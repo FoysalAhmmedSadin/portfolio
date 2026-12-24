@@ -168,3 +168,10 @@ footer p { color: #68776e; font-size: 11px; margin: 22px 0 0; }
   font-family: 'Diavlo Name', 'Poppins', sans-serif;
   font-weight: 700;
 }
+
+/* Use the custom Diavlo wordmark style for text-based footer marks. */
+.footer-brand {
+  font-family: 'Diavlo Name', 'Poppins', sans-serif;
+  font-weight: 700;
+  letter-spacing: .02em;
+}
