@@ -175,3 +175,13 @@ footer p { color: #68776e; font-size: 11px; margin: 22px 0 0; }
   font-weight: 700;
   letter-spacing: .02em;
 }
+
+
+/* Match the navigation wordmark to the FAS. footer mark. */
+.brand {
+  font-family: 'Diavlo Name', 'Poppins', sans-serif;
+  font-weight: 700;
+  letter-spacing: .02em;
+  color: #f2fff8;
+}
+.brand span { color: var(--accent); }
